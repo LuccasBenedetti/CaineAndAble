@@ -8,3 +8,5 @@ venv/
 ENV/
 *.log
 .DS_Store
+memoria_longo_prazo.txt
+fluxo_de_consciencia.log
